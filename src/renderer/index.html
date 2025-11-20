@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OS Excelsior - Kronos 3.0</title>
+  <link rel="stylesheet" href="xterm.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Splash Screen -->
+  <div id="splash-screen" class="splash-screen">
+    <div class="splash-content">
+      <div class="splash-border">
+        <pre class="splash-title">
+██████████████████████████████████████████████████████████████████
+█                                                                █
+█    ОПЕРАЦИОННАЯ СИСТЕМА ЭКСЕЛЬСИОР                            █
+█    РАБОЧАЯ СТАНЦИЯ КРОНОС 3.0                                 █
+█                                                                █
+█    64-БИТНАЯ АРХИТЕКТУРА                                      █
+█    ГРУППА ИССЛЕДОВАНИЙ КРОНОС                                 █
+█    СИБИРСКОЕ ОТДЕЛЕНИЕ АН СССР, НОВОСИБИРСК                   █
+█                                                                █
+█    ВЕРСИЯ: 3.0.1985        СБОРКА: КРГ.СО.64.1127            █
+█                                                                █
+██████████████████████████████████████████████████████████████████
+        </pre>
+        <div class="splash-status">
+          <p class="init-text">Инициализация подсистем...</p>
+          <div id="init-progress"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Terminal Container -->
+  <div id="terminal-container" class="terminal-container" style="display: none;">
+    <div id="terminal"></div>
+  </div>
+
+  <script type="module" src="renderer.js"></script>
+</body>
+</html>

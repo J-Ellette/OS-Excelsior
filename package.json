@@ -1,0 +1,40 @@
+{
+  "name": "os-excelsior",
+  "version": "3.0.1985",
+  "description": "OS Excelsior - Kronos 3.0 64-bit Workstation",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "start": "npm run build:all && electron .",
+    "dev": "npm run build:all && electron .",
+    "build": "npm run build:all && electron-builder",
+    "build:win": "npm run build:all && electron-builder --win",
+    "build:mac": "npm run build:all && electron-builder --mac",
+    "build:linux": "npm run build:all && electron-builder --linux",
+    "compile": "tsc",
+    "build:main": "tsc --project tsconfig.main.json",
+    "build:renderer": "node build-renderer.js",
+    "build:copy": "pwsh -Command \"Copy-Item src/renderer/index.html dist/renderer/ -Force; Copy-Item src/renderer/styles.css dist/renderer/ -Force; Copy-Item node_modules/xterm/css/xterm.css dist/renderer/ -Force\"",
+    "build:all": "npm run build:main && npm run build:renderer && npm run build:copy"
+  },
+  "keywords": [
+    "terminal",
+    "kronos",
+    "os-excelsior",
+    "soviet"
+  ],
+  "author": "Kronos Research Group",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "electron": "^39.2.3",
+    "electron-builder": "^26.0.12",
+    "esbuild": "^0.27.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "node-pty": "1.1.0-beta37",
+    "xterm": "^5.3.0",
+    "xterm-addon-fit": "^0.8.0",
+    "xterm-addon-web-links": "^0.9.0"
+  }
+}

@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Consolas', 'Courier New', monospace;
+  background-color: #0C0C0C;
+  color: #CCCCCC;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Splash Screen Styles */
+.splash-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background-color: #0C0C0C;
+  color: #3A96DD;
+  animation: fadeIn 0.5s;
+}
+
+.splash-content {
+  text-align: center;
+  padding: 20px;
+}
+
+.splash-border {
+  border: 2px solid #3A96DD;
+  padding: 30px;
+  background-color: rgba(12, 12, 12, 0.95);
+}
+
+.splash-title {
+  color: #3A96DD;
+  font-size: 11px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  white-space: pre;
+}
+
+.splash-status {
+  margin-top: 20px;
+  color: #F9F1A5;
+}
+
+.init-text {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+#init-progress {
+  color: #16C60C;
+  font-size: 12px;
+  text-align: left;
+  min-height: 120px;
+}
+
+.init-item {
+  margin: 5px 0;
+  animation: fadeIn 0.3s;
+}
+
+/* Terminal Styles */
+.terminal-container {
+  height: 100vh;
+  width: 100vw;
+  padding: 10px;
+  background-color: #0C0C0C;
+}
+
+#terminal {
+  height: 100%;
+  width: 100%;
+}
+
+/* Xterm.js Custom Styling */
+.xterm {
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 14px;
+  font-feature-settings: "liga" 0;
+  position: relative;
+  user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+}
+
+.xterm.focus,
+.xterm:focus {
+  outline: none;
+}
+
+.xterm .xterm-viewport {
+  overflow-y: scroll;
+  cursor: default;
+  position: absolute;
+  right: 0;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background-color: #0C0C0C;
+}
+
+.xterm .xterm-screen {
+  position: relative;
+}
+
+.xterm .xterm-screen canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.xterm .xterm-scroll-area {
+  visibility: hidden;
+}
+
+.xterm-char-measure-element {
+  display: inline-block;
+  visibility: hidden;
+  position: absolute;
+  top: 0;
+  left: -9999em;
+  line-height: normal;
+}
+
+.xterm-rows {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.xterm-rows > div {
+  white-space: nowrap;
+}
+
+.xterm .xterm-helpers {
+  position: absolute;
+  top: 0;
+  z-index: 5;
+}
+
+.xterm .xterm-helper-textarea {
+  position: absolute;
+  opacity: 0;
+  left: -9999em;
+  top: 0;
+  width: 0;
+  height: 0;
+  z-index: -5;
+  white-space: nowrap;
+  overflow: hidden;
+  resize: none;
+}
+
+/* Scrollbar Styling */
+.xterm .xterm-viewport::-webkit-scrollbar {
+  width: 10px;
+}
+
+.xterm .xterm-viewport::-webkit-scrollbar-track {
+  background: #0C0C0C;
+}
+
+.xterm .xterm-viewport::-webkit-scrollbar-thumb {
+  background: #3A96DD;
+  border-radius: 5px;
+}
+
+.xterm .xterm-viewport::-webkit-scrollbar-thumb:hover {
+  background: #61D6D6;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,40 @@
+appId: com.kronos.os-excelsior
+productName: OS Excelsior
+copyright: Copyright © 1985 Kronos Research Group
+
+directories:
+  output: release
+  buildResources: assets
+
+files:
+  - dist/**/*
+  - node_modules/**/*
+  - package.json
+  - scripts/**/*
+
+extraResources:
+  - scripts/os-excelsior-profile.ps1
+
+win:
+  target:
+    - nsis
+    - portable
+  
+mac:
+  target:
+    - dmg
+    - zip
+  category: public.app-category.developer-tools
+
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Development
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: OS Excelsior
